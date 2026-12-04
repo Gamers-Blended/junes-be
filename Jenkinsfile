@@ -16,6 +16,7 @@ pipeline {
         // For docker-compose
         POSTGRES_USER            = credentials('POSTGRES_USER')
         POSTGRES_PASSWORD        = credentials('POSTGRES_PASSWORD')
+        POSTGRES_DB              = credentials('POSTGRES_DB')
         MONGO_INITDB_ROOT_USERNAME = credentials('MONGO_INITDB_ROOT_USERNAME')
         MONGO_INITDB_ROOT_PASSWORD = credentials('MONGO_INITDB_ROOT_PASSWORD')
         PGADMIN_DEFAULT_EMAIL    = credentials('PGADMIN_DEFAULT_EMAIL')
