@@ -131,10 +131,10 @@ services:
       redis:
         condition: service_healthy
     environment:
-      - MONGO_URI=mongodb://${MONGO_ROOT_USER}:${MONGO_ROOT_PASSWORD}@mongodb:27017/${MONGO_DB_NAME}?authSource=admin
+      - MONGO_URI=${MONGODB_URI}
       - MONGO_DB_NAME=${MONGO_DB_NAME}
       - MONGO_COLLECTION_NAME=${MONGO_COLLECTION_NAME}
-      - REDIS_URL=${REDIS_URL}
+      - REDIS_URL=redis://redis:6379
       - ENV=production
       - LOG_LEVEL=info
     networks:

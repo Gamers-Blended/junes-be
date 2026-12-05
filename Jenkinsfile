@@ -19,6 +19,8 @@ pipeline {
         POSTGRES_DB              = credentials('POSTGRES_DB')
         MONGO_INITDB_ROOT_USERNAME = credentials('MONGO_INITDB_ROOT_USERNAME')
         MONGO_INITDB_ROOT_PASSWORD = credentials('MONGO_INITDB_ROOT_PASSWORD')
+        MONGO_DB_NAME            = credentials('MONGO_DB_NAME')
+        MONGO_COLLECTION_NAME    = credentials('MONGO_COLLECTION_NAME')
         PGADMIN_DEFAULT_EMAIL    = credentials('PGADMIN_DEFAULT_EMAIL')
         PGADMIN_DEFAULT_PASSWORD = credentials('PGADMIN_DEFAULT_PASSWORD')
         RABBITMQ_DEFAULT_USER    = credentials('RABBITMQ_DEFAULT_USER')
