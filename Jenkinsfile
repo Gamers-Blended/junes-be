@@ -43,6 +43,8 @@ pipeline {
         RABBITMQ_PORT           = credentials('RABBITMQ_PORT')
         RABBITMQ_USERNAME       = credentials('RABBITMQ_USERNAME')
         RABBITMQ_PASSWORD       = credentials('RABBITMQ_PASSWORD')
+        REDIS_HOST              = credentials('REDIS_HOST')
+        REDIS_PORT              = credentials('REDIS_PORT')
         KAFKA_BOOTSTRAP_SERVERS = credentials('KAFKA_BOOTSTRAP_SERVERS')
         KAFKA_CONSUMER_GROUP    = credentials('KAFKA_CONSUMER_GROUP')
         POSTGRES_URL            = credentials('POSTGRES_URL')

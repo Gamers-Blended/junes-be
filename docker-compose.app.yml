@@ -342,7 +342,8 @@ services:
       - POSTGRES_USERNAME
       - POSTGRES_PASSWORD
       - MONGODB_URI
-      - SPRING_DATA_REDIS_HOST=redis
+      - REDIS_HOST
+      - REDIS_PORT
       - SPRING_CONFIG_IMPORT=file:/config/application.properties
     volumes:
       - ${PROD_CONFIG}:/config/application.properties:ro
